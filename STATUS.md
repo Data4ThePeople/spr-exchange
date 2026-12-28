@@ -63,3 +63,4 @@ None.
 - 2026-11-03 Eric ran /step 2g, taken as confirming 2f. Step 2g opened: EMAIL.md drafted from the post text; hero email JPG 1680x1080 at 294KB. Waiting for approve or reject.
 - 2026-11-03 Eric approved EMAIL.md and confirmed 2g. Post complete: draft aunDJBIAAC4AasV2 sits in the Migration Release for Eric to publish.
 - 2026-12-28 Redesign: spr-below-the-floor moved to the new site design (2 pictures, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.
+- 2026-12-28 Redesign: spr-exchange moved to the new site design (1 new picture with titles, captions and alt text). POST.md now follows the live page's wording. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

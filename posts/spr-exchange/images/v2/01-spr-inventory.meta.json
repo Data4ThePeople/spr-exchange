@@ -1,0 +1,11 @@
+{
+  "title": "The Strategic Petroleum Reserve by week, 1982 to 2026",
+  "caption": "Million barrels by week of the year, 1982 to 2026, through October 2, 2026. The blue line is 2026. A few weeks missing from 1982 and 1983 are filled in for the average and the band.",
+  "source": "EIA Weekly Petroleum Status Report",
+  "source_ids": [],
+  "alt": "Line chart of the Strategic Petroleum Reserve by week of the year, in million barrels, with one line per year since 1982. Most years sit between 500 and 700 million. Past years are gray, with a dashed average near 590 million. The bold blue 2026 line starts near 415 million, falls from about week 13, and ends near 283 million at week 40, below every other year at that point except 1982.",
+  "width": "wide",
+  "data_through": "2026-10-02",
+  "cadence": "weekly",
+  "method_link": "https://github.com/Data4ThePeople/spr-exchange/blob/main/DATASETS.md"
+}

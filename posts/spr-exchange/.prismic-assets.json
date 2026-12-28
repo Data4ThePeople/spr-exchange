@@ -12,5 +12,12 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/EqUevwblHW9OnMqG_spr-exchange-hero-1680x1080.png?auto=format,compress",
     "stamp": "3389830:1791756055"
+  },
+  "images/v2/01-spr-inventory.png": {
+    "id": "PKhIsfCHRUwwilS_",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/PKhIsfCHRUwwilS__01-spr-inventory.png?auto=format,compress",
+    "stamp": "170281:1798495882"
   }
 }
