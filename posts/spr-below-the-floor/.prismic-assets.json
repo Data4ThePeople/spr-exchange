@@ -19,5 +19,19 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/YnfwpU03YuXUVl9t_spr-below-the-floor-hero-1680x1080.png?auto=format,compress",
     "stamp": "3296025:1793638675"
+  },
+  "images/v2/01-newest-rounds.png": {
+    "id": "y4ZK-8hKK9p4TzkS",
+    "width": 1600,
+    "height": 1610,
+    "url": "https://images.prismic.io/data4thepeople/y4ZK-8hKK9p4TzkS_01-newest-rounds.png?auto=format,compress",
+    "stamp": "188789:1798484919"
+  },
+  "images/v2/02-round-4-profit.png": {
+    "id": "YD0IL231qD1Ne-2N",
+    "width": 1600,
+    "height": 1690,
+    "url": "https://images.prismic.io/data4thepeople/YD0IL231qD1Ne-2N_02-round-4-profit.png?auto=format,compress",
+    "stamp": "223177:1798484919"
   }
 }

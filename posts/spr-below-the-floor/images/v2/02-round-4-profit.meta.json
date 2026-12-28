@@ -1,0 +1,11 @@
+{
+  "title": "The math on one borrowed barrel in the October round",
+  "caption": "Best lot and return window: Bryan Mound, November 2026 pickup, returned November to December 2029, at the lowest premium allowed. Bids above the minimum would leave less. Sale price is the futures contract for the month after pickup. Leaves out shipping, crude quality, the bank guarantee and interest.",
+  "source": "U.S. Department of Energy award sheet and request for proposals; NYMEX WTI futures closes as relayed by Yahoo Finance",
+  "source_ids": [],
+  "alt": "Card showing the math of borrowing one barrel in round 4. Sell one barrel now: $88.43. Buy back 1 barrel plus 17.5% extra: $78.56. Left over per barrel: $9.87. The price on bid day was 32.3% higher than the price for November to December 2029. Estimated profit before transportation costs, if prices were locked in the day bids were due: $47 million, from 4.8 million barrels borrowed by trading companies times $9.87.",
+  "width": "column",
+  "data_through": "2026-10-06",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SPR_explainer/blob/main/DATASETS.md"
+}

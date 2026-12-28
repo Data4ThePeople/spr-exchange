@@ -29,8 +29,10 @@ This is a quick update. For how these oil loans work, see [our first post on the
 
 The department posted the results of two more rounds on October 29. In the first, awarded as of October 13, companies took [23.8 million of the 40 million barrels offered](https://www.spr.doe.gov/posting/EXCHANGE/2-FY26%20SPR%20Oil%20Release%20No.%204/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%204%20Award%20Information.pdf), or 59.5%. In the second, awarded as of October 28, they took [16.75 million of the 17 million offered](https://www.spr.doe.gov/posting/EXCHANGE/1-FY27%20SPR%20Oil%20Release%20No.%201/1-Request%20for%20Proposal/FY27%20SPR%20Oil%20Release%20No.%201%20Award%20Information.pdf), or 98.5%. The chart below shows who borrowed the oil in each round.
 
-![Bar chart of barrels awarded to each company in two rounds of the Strategic Petroleum Reserve exchange, colored by type of company. In FY26 Release No. 4, 23.8 of 40 million barrels offered were awarded: ExxonMobil 16, Macquarie 3.15, Atlantic Trading and Marketing (TotalEnergies) 2.45, Gunvor USA 1.35, Energy Transfer Crude Marketing 0.55, Trafigura 0.3. In FY27 Release No. 1, 16.75 of 17 million were awarded: Trafigura 4.875, Gunvor USA 4.6, Vitol 4.15, Macquarie 1.775, Phillips 66 1.35.](images/01-newest-rounds.png)
-*Source: U.S. Department of Energy award sheets and requests for proposals. Type of company is our classification.*
+#### Who borrowed oil in the two newest rounds
+
+![Bar chart of million barrels awarded in two rounds of the Strategic Petroleum Reserve exchange, colored by type of company. In FY26 Release No. 4, 23.8 of 40 million offered: ExxonMobil 16, Macquarie 3.15, Atlantic Trading & Marketing (TotalEnergies) 2.45, Gunvor USA 1.35, Energy Transfer Crude Marketing 0.55, Trafigura 0.3. In FY27 Release No. 1, 16.75 of 17 million: Trafigura 4.875, Gunvor USA 4.6, Vitol 4.15, Macquarie 1.775, Phillips 66 1.35.](images/v2/01-newest-rounds.png)
+*Million barrels awarded to each company. Source: U.S. Department of Energy award sheets and requests for proposals. Type of company is our classification.*
 
 The two rounds went to different kinds of borrowers. In the first, a refiner, ExxonMobil, took 67.2% of the oil, and trading companies took 20.2%. In the second, trading companies took 91.9%: Trafigura, Gunvor, Vitol and Macquarie. These are firms that buy and sell oil but do not run U.S. refineries. Across both rounds, trading companies took 20.2 million barrels, or 49.8%.
 
@@ -51,8 +53,10 @@ In short, it's best to take these payback dates with a grain of salt.
 
 The chart below repeats the math from our first post for the first of the two rounds, using futures prices on October 6, the day bids were due, and the smallest amount of extra oil the government would accept.
 
-![Card showing the math of borrowing one barrel in round 4. Sell one barrel now: $88.43. Buy back 1 barrel plus 17.5% extra: $78.56. Left over per barrel: $9.87. The price on bid day was 32.3% higher than the price for November to December 2029. Estimated profit before transportation costs, if prices were locked in the day bids were due: $47 million, from 4.8 million barrels borrowed by trading companies times $9.87.](images/02-round-4-profit.png)
-*Source: U.S. Department of Energy award sheet and request for proposals; NYMEX WTI futures closes as relayed by Yahoo Finance. Best lot and return window shown, at the lowest premium allowed. Before shipping and other costs.*
+#### The math on one borrowed barrel in the October round
+
+![Card showing the math of borrowing one barrel in round 4. Sell one barrel now: $88.43. Buy back 1 barrel plus 17.5% extra: $78.56. Left over per barrel: $9.87. The price on bid day was 32.3% higher than the price for November to December 2029. Estimated profit before transportation costs, if prices were locked in the day bids were due: $47 million, from 4.8 million barrels borrowed by trading companies times $9.87.](images/v2/02-round-4-profit.png)
+*Source: U.S. Department of Energy award sheet and request for proposals; NYMEX WTI futures closes as relayed by Yahoo Finance. Best lot and return window shown, at the lowest premium allowed. Leaves out shipping, crude quality, the bank guarantee and interest. Bids above the minimum would leave less.*
 
 We cannot do the same math for the second round yet. We do not have futures prices for its bid day, October 21, that we can check against a second source. But the signs point to a trade that borrowers expected to pay well. Companies took 98.5% of the oil even though the government asked for more extra oil than in the first round, and trading companies took 92% of it. That's enough of a signal to tell me that borrowers expected a lot of money to be made in this round.
 

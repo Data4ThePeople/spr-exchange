@@ -1,0 +1,11 @@
+{
+  "title": "Who borrowed oil in the two newest rounds",
+  "caption": "Million barrels awarded to each company, colored by type of company, which is our classification. These are loans: the oil is owed back with extra barrels. The department publishes barrels awarded, not delivered.",
+  "source": "U.S. Department of Energy award sheets and requests for proposals",
+  "source_ids": [],
+  "alt": "Bar chart of million barrels awarded in two rounds of the Strategic Petroleum Reserve exchange, colored by type of company. In FY26 Release No. 4, 23.8 of 40 million offered: ExxonMobil 16, Macquarie 3.15, Atlantic Trading & Marketing (TotalEnergies) 2.45, Gunvor USA 1.35, Energy Transfer Crude Marketing 0.55, Trafigura 0.3. In FY27 Release No. 1, 16.75 of 17 million: Trafigura 4.875, Gunvor USA 4.6, Vitol 4.15, Macquarie 1.775, Phillips 66 1.35.",
+  "width": "column",
+  "data_through": "2026-10-28",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/SPR_explainer/blob/main/DATASETS.md"
+}
