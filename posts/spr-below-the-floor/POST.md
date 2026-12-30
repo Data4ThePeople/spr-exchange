@@ -27,6 +27,8 @@ This is a quick update. For how these oil loans work, see [our first post on the
 
 ## What was just lent, and to whom
 
+::: spacer 5px
+
 The department posted the results of two more rounds on October 29. In the first, awarded as of October 13, companies took [23.8 million of the 40 million barrels offered](https://www.spr.doe.gov/posting/EXCHANGE/2-FY26%20SPR%20Oil%20Release%20No.%204/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%204%20Award%20Information.pdf), or 59.5%. In the second, awarded as of October 28, they took [16.75 million of the 17 million offered](https://www.spr.doe.gov/posting/EXCHANGE/1-FY27%20SPR%20Oil%20Release%20No.%201/1-Request%20for%20Proposal/FY27%20SPR%20Oil%20Release%20No.%201%20Award%20Information.pdf), or 98.5%. The chart below shows who borrowed the oil in each round.
 
 #### Who borrowed oil in the two newest rounds
@@ -37,6 +39,8 @@ The department posted the results of two more rounds on October 29. In the first
 The two rounds went to different kinds of borrowers. In the first, a refiner, ExxonMobil, took 67.2% of the oil, and trading companies took 20.2%. In the second, trading companies took 91.9%: Trafigura, Gunvor, Vitol and Macquarie. These are firms that buy and sell oil but do not run U.S. refineries. Across both rounds, trading companies took 20.2 million barrels, or 49.8%.
 
 ## When the oil is due back
+
+::: spacer 5px
 
 These are still loans. Companies pick up the oil from November 2026 through January 2027 and must return it later, plus extra barrels. How much extra depends on how late they return it.
 
@@ -51,6 +55,8 @@ In short, it's best to take these payback dates with a grain of salt.
 
 ## What the first round could pay
 
+::: spacer 5px
+
 The chart below repeats the math from our first post for the first of the two rounds, using futures prices on October 6, the day bids were due, and the smallest amount of extra oil the government would accept.
 
 #### The math on one borrowed barrel in the October round
@@ -61,6 +67,8 @@ The chart below repeats the math from our first post for the first of the two ro
 We cannot do the same math for the second round yet. We do not have futures prices for its bid day, October 21, that we can check against a second source. But the signs point to a trade that borrowers expected to pay well. Companies took 98.5% of the oil even though the government asked for more extra oil than in the first round, and trading companies took 92% of it. That's enough of a signal to tell me that borrowers expected a lot of money to be made in this round.
 
 ## How low can the reserve go?
+
+::: spacer 5px
 
 It's becoming clear, based on the disagreement in expert opinions, that the true bottom is not known.
 
@@ -77,11 +85,15 @@ The real low point depends on timing. If oil from the first 2026 loans comes bac
 
 ## What to watch
 
+::: spacer 5px
+
 The weekly numbers will tell us how low the reserve goes this winter, and whether the experts who drew the line at 250 million to 300 million barrels were right. We will keep watching. You can watch alongside us each week using our [free interactive oil inventory data visualization](https://www.data4thepeople.com/p/methodology-the-petroleum-inventory-seasonality-ch).
 
 ::: divider
 
 ## What this does not tell you
+
+::: spacer 5px
 
 - **The extra oil each company agreed to return.** The department publishes only the minimum. Our profit math uses the minimum, so it is the most a borrower could make at those prices.
 - **Which lots and return dates each company chose.** The award sheets list only a company and a barrel count.
@@ -91,6 +103,8 @@ The weekly numbers will tell us how low the reserve goes this winter, and whethe
 - **Whether every barrel awarded is picked up.** The department publishes barrels awarded, not barrels delivered.
 
 ## Common questions
+
+::: spacer 5px
 
 ### How much oil is in the Strategic Petroleum Reserve now?
 

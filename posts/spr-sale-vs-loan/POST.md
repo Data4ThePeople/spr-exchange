@@ -27,6 +27,8 @@ The detail that mattered most was this - does the government sell its emergency 
 
 ## Same reserve, different winners
 
+::: spacer 5px
+
 In 2022, as a response to Russia's invasion of Ukraine and the resulting oil market chaos, the Energy Department held seven emergency sales and sold 180.66 million barrels to 16 companies. In 2026 it has lent 133.56 million barrels to 13 companies so far. The chart below shows what kinds of companies got the oil each time.
 
 <iframe src="https://data4thepeople.github.io/spr-exchange/dist/compare.html?part=who" width="100%" height="1540" loading="lazy" style="border:0" title="Who got the oil: the 2022 sales and the 2026 loans"></iframe>
@@ -42,6 +44,8 @@ The largest buyer in 2022 was Valero, a refiner, with 25.7% of the oil. The larg
 One caution: the company types are our labels. They tell you who signed the deal, not where any barrel ended up.
 
 ## Structuring the release as a sale vs. a loan had big implications
+
+::: spacer 5px
 
 So why did different companies win? Here is the part I think matters most. The chart below puts the two deals side by side.
 
@@ -67,6 +71,8 @@ In my view, that is the key difference:
 
 ## What the government could not control
 
+::: spacer 5px
+
 There is a second explanation, and the data cannot rule it out.
 
 In 2026, oil has sold for much more overseas than it has in the United States. That pulls barrels toward ships, and shipping oil around the world is what trading houses do. From March through July, crude oil exports from the Gulf Coast ran about 40% above the same months of 2022.
@@ -74,6 +80,8 @@ In 2026, oil has sold for much more overseas than it has in the United States. T
 So both things are likely at work: the design of the deal, and the pull of higher prices abroad. I cannot tell you how much of the change belongs to each.
 
 ## The risk of lending oil: getting it back on time
+
+::: spacer 5px
 
 We now have the government's own records on this, from the last time it lent oil.
 
@@ -91,6 +99,8 @@ But look at what this means for the reserve. Oil lent in 2022 and promised for 2
 **And the government knew about these delays going into 2026.** It still chose to lend again. Five of the six companies whose return dates were pushed back on those earlier loans are borrowing again this year.
 
 ## What happened to the sale proceeds in 2022?
+
+::: spacer 5px
 
 The 2022 sales had their own problem. Yes, we got money for the oil, and more of the oil went to refiners. But follow the money. The chart below shows where it went.
 
@@ -116,6 +126,8 @@ Put those numbers side by side. We sold 180.66 million barrels. We bought back a
 
 ## Unearthing the devilish details
 
+::: spacer 5px
+
 We covered a lot of ground today. We started with a choice that sounds small, sell or lend, and saw very different companies end up with the oil. And somehow we ended with Congress taking back 73% of the 2022 sale money.
 
 What ties these two findings together? They are details buried in government files, and they help explain why our emergency oil reserve is where it is today.
@@ -130,6 +142,8 @@ The bad news is we may not like what we find.
 
 ## What this does not tell you
 
+::: spacer 5px
+
 - **Where the oil went.** Crude oil is interchangeable once it enters the market. The records show who signed each deal, not where any barrel was refined or shipped.
 - **Why any company did or did not bid.** We can see every 2022 offer. We cannot see the 2026 offers at all.
 - **How much of the change is due to the design of the deal.** Prices abroad, the cause of the shortage and what refineries needed all differ between 2022 and 2026.
@@ -138,6 +152,8 @@ The bad news is we may not like what we find.
 - **Exactly how much oil was delivered or paid for.** Our sale and purchase figures are awards. The $16.99 billion received is the department's own count.
 
 ## Common questions
+
+::: spacer 5px
 
 ### Who bought the oil sold from the Strategic Petroleum Reserve in 2022?
 

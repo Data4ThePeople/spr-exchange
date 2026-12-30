@@ -12,8 +12,8 @@ description: How the Strategic Petroleum Reserve works, why it is being drawn do
 keywords: how does the Strategic Petroleum Reserve work, why is the SPR being drawn down, SPR drawdown 2026, how much oil is in the SPR, Strategic Petroleum Reserve explained, SPR exchange, who borrowed SPR oil, when will the SPR be refilled
 schema_type: article
 drop_cap: false
-heading_spacer: none
-caption_spacer: none
+heading_spacer: 20px
+caption_spacer: 20px
 dividers: false
 prismic_id: aswH9xEAACkAt-Zz
 updated: 2026-10-11
@@ -50,6 +50,8 @@ All this said, it's time to show you how this all works - to "show you the money
 
 ## A brief history of the SPR
 
+::: spacer 5px
+
 Congress created the Strategic Petroleum Reserve in 1975, after the 1973-74 oil embargo. The government stores crude oil in underground salt caverns along the Gulf Coast, at four sites in Texas and Louisiana. The first oil went in during 1977. By the end of 2009 the reserve held 726.6 million barrels, the most it has ever held.
 
 The law lets the President order oil released during a "severe energy supply interruption." The largest release so far came in 2022, when the government sold 180 million barrels after Russia invaded Ukraine. By June 2023 the reserve was down to 347.2 million barrels, less than half its peak. It was then refilled slowly, to 415.4 million barrels by February 2026.
@@ -60,6 +62,8 @@ Then came this year. On February 28, a conflict began in the Middle East that di
 
 ## How the SPR works in 2026
 
+::: spacer 5px
+
 There is one big difference between the SPR drawdown in 2022 and the one in 2026. In 2022, the oil was sold. The SPR oil is now being lent.
 
 The Energy Department calls it an "exchange." A company borrows crude oil from the reserve now and promises to return the same amount of oil later, plus extra barrels. The extra is called a premium. It works like interest, paid in oil.
@@ -69,6 +73,8 @@ Here is where the auction comes in. For each batch of oil, the department sets a
 ::: spacer 20px
 
 ## Who took the barrels
+
+::: spacer 5px
 
 After each round, the department posts a one-page sheet listing the winners. We combined every sheet into one ledger, shown below, that you can search and download for free. It lists every contract in the 2026 Strategic Petroleum Reserve exchange: the company, the site, the type of oil and the number of barrels.
 
@@ -85,6 +91,8 @@ The contracts do not say where the oil has to go. Ownership passes to the borrow
 ::: spacer 20px
 
 ## Why pay 20% interest in oil?
+
+::: spacer 5px
 
 Returning 120 barrels for every 100 borrowed may sound like a bad deal, until you do the math. The chart below walks through one barrel in three of the six rounds to illustrate how the economics work from the borrower's perspective.
 
@@ -112,6 +120,8 @@ Translation: SPR drawdowns are not over, and may pick up again.
 
 ## When does the oil come back?
 
+::: spacer 5px
+
 Each contract lets the borrower pick from a set of return dates, and later dates carry a slightly higher premium. The chart below shows the earliest and the latest that the contracts allow the oil to be returned.
 
 ::: spacer 20px
@@ -125,6 +135,8 @@ The department has not published which dates each company chose, so the real pat
 ::: spacer 20px
 
 ## Two risks we have taken on
+
+::: spacer 5px
 
 The Energy Department has a case for all of this. Releasing oil in a supply emergency is what the reserve is for. A loan also brings oil back, which the 2022 sale did not, and the department says the premiums will leave the reserve with more barrels than it lent.
 
@@ -147,6 +159,8 @@ That has happened before. Return dates were pushed back more than once on oil le
 ::: spacer 20px
 
 ## My view
+
+::: spacer 5px
 
 I am very upset by all of this.
 
@@ -173,6 +187,8 @@ Tomorrow we will look at how the 2021 and 2022 loans worked, and how they compar
 ::: divider
 
 ## What this does not tell you
+
+::: spacer 5px
 
 - **What any company earned.** The profit figures are our estimates of what the government's terms allowed. They use the minimum premium, one pricing day, and the best pickup and return dates on offer. Actual bids are not public.
 - **The borrowers' costs.** Shipping, pipeline and terminal fees, the bank guarantee, and the lower price of high-sulfur oil are left out. All of them reduce what is left over.
